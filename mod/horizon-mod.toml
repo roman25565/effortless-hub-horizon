@@ -1,0 +1,15 @@
+id = "effortless_hub"
+name = "Effortless Building (Hub)"
+version = "0.2.1-hub.1"
+description = "Effortless Building by gbmungunshagai-png (a port of Requios's mod), rebuilt for Horizon 11cd443: build modes, radial menu, mirror, array and radial mirror modifiers, quick replace, undo and redo."
+authors = ["Requios", "gbmungunshagai-png", "roman25565"]
+license = "LGPL-2.1-only"
+# A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
